@@ -369,122 +369,122 @@
     "tradingview": "TWSE-8996"
   },
   "AMAT": {
-    "close": "295",
-    "change_pct": "-7.18%",
+    "close": "300",
+    "change_pct": "-5.57%",
     "ticker": "AMAT",
     "tradingview": "NASDAQ-AMAT"
   },
   "ANET": {
-    "close": "230",
-    "change_pct": "-0.36%",
+    "close": "231",
+    "change_pct": "+0.14%",
     "ticker": "ANET",
     "tradingview": "NYSE-ANET"
   },
   "ASML": {
-    "close": "1,346",
-    "change_pct": "-4.43%",
+    "close": "1,360",
+    "change_pct": "-3.44%",
     "ticker": "ASML",
     "tradingview": "NASDAQ-ASML"
   },
   "ASTS": {
-    "close": "28.66",
-    "change_pct": "-12.70%",
+    "close": "28.58",
+    "change_pct": "-12.96%",
     "ticker": "ASTS",
     "tradingview": "NASDAQ-ASTS"
   },
   "AVGO": {
-    "close": "396",
-    "change_pct": "-1.06%",
+    "close": "399",
+    "change_pct": "-0.16%",
     "ticker": "AVGO",
     "tradingview": "NASDAQ-AVGO"
   },
   "CEG": {
-    "close": "280",
-    "change_pct": "-0.25%",
+    "close": "282",
+    "change_pct": "+0.41%",
     "ticker": "CEG",
     "tradingview": "NASDAQ-CEG"
   },
   "CIEN": {
-    "close": "270",
-    "change_pct": "-7.90%",
+    "close": "273",
+    "change_pct": "-7.08%",
     "ticker": "CIEN",
     "tradingview": "NYSE-CIEN"
   },
   "COHR": {
-    "close": "253",
-    "change_pct": "-11.26%",
+    "close": "260",
+    "change_pct": "-8.78%",
     "ticker": "COHR",
     "tradingview": "NYSE-COHR"
   },
   "ETN": {
-    "close": "331",
-    "change_pct": "-1.89%",
+    "close": "335",
+    "change_pct": "-0.73%",
     "ticker": "ETN",
     "tradingview": "NYSE-ETN"
   },
   "GEV": {
-    "close": "804",
-    "change_pct": "-2.26%",
+    "close": "812",
+    "change_pct": "-1.25%",
     "ticker": "GEV",
     "tradingview": "NYSE-GEV"
   },
   "GLW": {
-    "close": "107",
-    "change_pct": "-3.20%",
+    "close": "109",
+    "change_pct": "-1.69%",
     "ticker": "GLW",
     "tradingview": "NYSE-GLW"
   },
   "KLAC": {
-    "close": "138",
-    "change_pct": "-6.40%",
+    "close": "140",
+    "change_pct": "-4.88%",
     "ticker": "KLAC",
     "tradingview": "NASDAQ-KLAC"
   },
   "LITE": {
-    "close": "631",
-    "change_pct": "-8.40%",
+    "close": "638",
+    "change_pct": "-7.31%",
     "ticker": "LITE",
     "tradingview": "NASDAQ-LITE"
   },
   "LMT": {
-    "close": "621",
-    "change_pct": "+1.84%",
+    "close": "622",
+    "change_pct": "+1.99%",
     "ticker": "LMT",
     "tradingview": "NYSE-LMT"
   },
   "LRCX": {
-    "close": "177",
-    "change_pct": "-7.30%",
+    "close": "180",
+    "change_pct": "-5.70%",
     "ticker": "LRCX",
     "tradingview": "NASDAQ-LRCX"
   },
   "MU": {
-    "close": "765",
-    "change_pct": "-4.43%",
+    "close": "767",
+    "change_pct": "-4.09%",
     "ticker": "MU",
     "tradingview": "NASDAQ-MU"
   },
   "PWR": {
-    "close": "657",
-    "change_pct": "-0.81%",
+    "close": "663",
+    "change_pct": "+0.09%",
     "ticker": "PWR",
     "tradingview": "NYSE-PWR"
   },
   "RKLB": {
-    "close": "56.11",
-    "change_pct": "-8.20%",
+    "close": "57.29",
+    "change_pct": "-6.27%",
     "ticker": "RKLB",
     "tradingview": "NASDAQ-RKLB"
   },
   "SNDK": {
-    "close": "85.53",
-    "change_pct": "-6.89%",
+    "close": "86.65",
+    "change_pct": "-5.66%",
     "ticker": "SNDK",
     "tradingview": "NASDAQ-SNDK"
   },
   "VST": {
-    "close": "149",
-    "change_pct": "-0.12%",
+    "close": "148",
+    "change_pct": "-0.49%",
     "ticker": "VST",
     "tradingview": "NYSE-VST"
   },
